@@ -6,7 +6,10 @@
             <b>🐴 ST Deslopper</b>
             <div class="inline-drawer-icon fa-solid fa-circle-chevron-down down"></div>
         </div>
-        <div class="inline-drawer-content sd_drawer">
+        <div class="inline-drawer-content">
+            <!-- Flex layout on an inner box: on the drawer content itself it beat ST's display: none,
+                 so the drawer started open. -->
+            <div class="sd_drawer">
             <div class="sd_master">
                 <label class="sd_switch_label sd_master_main" for="st_deslopper_setting_enabled" title="Master switch: off shows and sends every reply exactly as written.">
                     <input id="st_deslopper_setting_enabled" type="checkbox" class="sd_switch" />
@@ -59,6 +62,7 @@
                     </div>
                     <span class="sd_note">Also in the wand menu and as /deslopper-stats.</span>
                 </div>
+            </div>
             </div>
         </div>
     </div>
